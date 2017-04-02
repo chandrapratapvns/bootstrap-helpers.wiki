@@ -1,0 +1,1 @@
+chandrapratapvns@gmail.com reserved all rights
